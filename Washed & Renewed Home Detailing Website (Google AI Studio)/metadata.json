@@ -1,0 +1,6 @@
+{
+  "name": "Washed and Renewed Hero Section",
+  "description": "A polished, modern full-screen hero section featuring the Washed & Renewed Home Detailing logo with clean typography, dynamic animations, and interactive elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

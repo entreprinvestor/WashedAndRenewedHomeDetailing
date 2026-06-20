@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Inter:wght@100..900&family=Alex+Brush&family=Caveat:wght@400..700&family=Herr+Von+Muellerhoff&family=Monsieur+La+Doulaise&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Breathing';
+  src: url('../breathing.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+  --font-script: "Breathing", "Herr Von Muellerhoff", "Alex Brush", cursive;
+  --font-handwriting: "Breathing", "Herr Von Muellerhoff", "Caveat", cursive;
+}
+
+.header-login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.cta-button-login {
+  display: inline-block !important;
+  background-color: #2E4BA4 !important;
+  color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  text-decoration: none !important;
+  padding: 8px 20px !important;
+  border-radius: 50px !important;
+  text-align: center !important;
+  box-shadow: 0 4px 10px rgba(46, 75, 164, 0.25) !important;
+  width: 110px !important;
+}
+
+.signup-redirect {
+  font-size: 10px !important;
+  color: #666666 !important;
+  font-weight: 500 !important;
+}
+
+.signup-redirect a {
+  color: #2E4BA4 !important;
+  text-decoration: underline !important;
+}
+
+/* RESTORE BREATHING FONT ONLY FOR MAIN SECTION TITLES */
+h2.section-title,
+[id="services"] h2,
+[id="clients"] h2,
+.main-section-header {
+  font-family: 'Breathing', sans-serif !important;
+  font-weight: normal !important;      /* Let the stylized script format naturally */
+  font-size: 32px !important;           /* Larger distinct size for main section labels */
+  letter-spacing: 0px !important;       
+  text-transform: uppercase !important;
+  color: #2E4AA4 !important;           /* Signature Navy Blue */
+}
+
+/* Sets everything to perfectly match the exact 18px size of your "LEARN MORE" button */
+nav a:not(#header-book-now-button), 
+.partnership-programs,
+.service-title, 
+.client-title,
+[class*="wash"], 
+[class*="detail"],
+#services h3,
+#clients h3 {
+  font-size: 18px !important;           /* Scales down the giant text to match the button */
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 700 !important;          /* Keeps it thick and bold */
+  letter-spacing: -0.02em !important;   /* Keeps it tight */
+  text-transform: uppercase !important;
+}
+
+/* Fixes normal nav links to stay un-bolded and black by default */
+nav a:not([class*="book-now"]):not(#header-book-now-button), 
+.partnership-programs {
+  font-weight: 400 !important;
+  color: #000000 !important;
+}
+
+/* NAVIGATION LINKS HOVER (Medium Bold Black) */
+nav a:not([class*="book-now"]):not(#header-book-now-button):hover, 
+.partnership-programs:hover {
+  font-weight: 600 !important;
+  color: #000000 !important;
+}
+
+/* UNIFIED CALL-TO-ACTION BUTTON STYLING (Derived from LEARN MORE button reference) */
+#header-book-now-button,
+#book-now-button,
+.book-now-button,
+nav [class*="book-now"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 12px 36px !important;
+  border-radius: 50px !important;              /* Elegant pill shape from LEARN MORE */
+  background-color: #2E4BA4 !important;         /* Solid Blue Background */
+  color: #ffffff !important;                    /* Crisp White text */
+  font-size: 20px !important;                   /* Match exact size from LEARN MORE */
+  font-weight: 300 !important;                  /* Smooth non-bold weight from LEARN MORE */
+  letter-spacing: -0.03em !important;           /* Tight spacing from LEARN MORE */
+  text-transform: uppercase !important;
+  font-family: 'Montserrat', sans-serif !important;
+  box-shadow: 0px 10px 28px rgba(45, 73, 255, 0.65) !important;
+  transition: all 0.2s ease-in-out !important;
+  height: 48px !important;
+  border: none !important;
+  white-space: nowrap !important;
+}
+
+/* INDIVIDUAL SERVICE/CLIENT ITEM TITLES (Signature Blue) */
+.service-title, 
+.client-title,
+[class*="wash"], 
+[class*="detail"],
+#services h3,
+#clients h3 {
+  font-weight: 700 !important;
+  color: #2E4AA4 !important;
+}
